@@ -53,5 +53,19 @@
     </div>
 </section>
 
+<section class="section media-section" id="stories">
+    <div class="container">
+        <div class="section-heading"><div class="eyebrow">See BrainShare in action</div><h2>Learning support that travels with you.</h2><p>Explore how BrainShare helps students discover resources, ask better questions and keep learning beyond the classroom.</p></div>
+        <div class="video-grid">
+            <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/KLpU79gmYjE" title="BrainShare learning video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-copy"><span class="video-label">Watch · 01</span><h3>Discover a smarter way to learn</h3><p>See how an AI-powered learning companion can make study time more focused and useful.</p></div></article>
+            <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/2_KBE0MAlgY" title="BrainShare remote learning video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-copy"><span class="video-label">Watch · 02</span><h3>Keep learning beyond the classroom</h3><p>Learn more about flexible, accessible support for students, families and schools.</p></div></article>
+        </div>
+        <div class="learner-story">
+            <div class="learner-photo"><img src="{{ asset('images/brainshare-learner.jpg') }}" alt="Young African learner studying with a smartphone" loading="lazy"><span class="photo-badge">Learning anywhere</span></div>
+            <div class="learner-copy"><div class="eyebrow">Made for real student life</div><h3>Every learner deserves a helpful next step.</h3><p>Whether a student is revising at home, travelling to school or asking a question over WhatsApp, BrainShare keeps useful learning support within reach.</p><a class="btn btn-soft" href="https://wa.me/256200911937" target="_blank" rel="noopener">Talk to the learning team →</a></div>
+        </div>
+    </div>
+</section>
+
 <section class="cta"><div class="container cta-inner"><div><h2>Ready to learn with more confidence?</h2><p>Start with a free student account, or sign in to continue your learning journey.</p></div><div class="hero-actions" style="margin:0"><a class="btn btn-dark" href="{{ route('login') }}">Go to login</a><a class="btn btn-ghost" href="{{ url('/register/student') }}">Register</a></div></div></section>
 @endsection
