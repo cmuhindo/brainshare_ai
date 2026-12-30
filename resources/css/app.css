@@ -301,3 +301,14 @@ EOF
     color: #083f32;
     background: #cbe957;
 }
+
+/* Improve contrast for AI tutor launcher supporting text */
+.chat-launcher .launcher-copy p {
+    color: #f0fff8;
+    opacity: 1;
+}
+
+.chat-launcher .launcher-note {
+    color: #d9f0e7;
+    opacity: 1;
+}
