@@ -18,16 +18,6 @@
         <div class="student-credit-pill"><span>✦</span><div><small>AI credits available</small><strong>{{ $totalCredits }}</strong></div><a href="/store">Get more</a></div>
     </section>
 
-    <section class="learning-launcher" id="start">
-        <div class="launcher-copy"><span class="launcher-icon">✦</span><div><span class="eyebrow">Start with your goal</span><h2>What do you want to learn today?</h2><p>Ask BrainShare for a clear answer, or turn a study area into your own guided course.</p></div></div>
-        <form method="post" action="/start" class="learning-form">
-            @csrf
-            <input name="topic" maxlength="200" placeholder="e.g. Respiration in plants and animals" value="{{ old('topic') }}" required aria-label="Study topic">
-            <div class="learning-form-actions"><button class="btn btn-primary" name="choice" value="ask" type="submit">Ask BrainShare <span aria-hidden="true">→</span></button><button class="btn btn-soft" name="choice" value="course" type="submit">Generate my course <span aria-hidden="true">✦</span></button></div>
-        </form>
-        <p class="launcher-note">Your question becomes a conversation you can revisit. Your course becomes a personal study path you can complete at your own pace.</p>
-    </section>
-
     <section class="journey-section">
         <div class="dashboard-heading"><div><span class="eyebrow">Your learning journey</span><h2>Pick up where you left off.</h2></div><a class="text-link" href="/market">Explore everything <span aria-hidden="true">→</span></a></div>
         <div class="journey-grid">
