@@ -312,3 +312,28 @@ EOF
     color: #d9f0e7;
     opacity: 1;
 }
+
+/* Restore launcher text sizing and improve readable contrast */
+.chat-launcher .launcher-copy p {
+    margin: 0;
+    color: #c4e1d4;
+    font-size: 1.05rem;
+    font-weight: 500;
+    line-height: 1.55;
+    opacity: 1;
+}
+
+.chat-launcher .launcher-note {
+    margin: .9rem 0 0 3.8rem;
+    color: #a8cbbb;
+    font-size: .82rem;
+    font-weight: 500;
+    line-height: 1.5;
+    opacity: 1;
+}
+
+@media (max-width: 580px) {
+    .chat-launcher .launcher-note {
+        margin-left: 0;
+    }
+}
