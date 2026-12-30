@@ -46,6 +46,26 @@
     </div>
 </section>
 
+<section class="section gsm-section" id="gsm-learning">
+    <div class="container gsm-grid">
+        <div class="gsm-visual">
+            <div class="gsm-glow"></div>
+            <img src="{{ asset('images/brainshare-gsm-phone.png') }}" alt="Simple GSM phone used to call the BrainShare AI eLearning Assistant" loading="lazy">
+            <span class="gsm-badge">No data bundle needed</span>
+        </div>
+        <div class="gsm-copy">
+            <div class="eyebrow">Learning beyond the internet</div>
+            <h2>A simple phone can open a world of learning.</h2>
+            <p>Students in rural areas should not be left behind because they do not have a smartphone or internet access. With BrainShare’s AI voice agent, learners can use an ordinary GSM phone to call, ask questions and get help from our AI eLearning Assistant.</p>
+            <div class="gsm-points">
+                <div><span>1</span><p><strong>Call the learning assistant</strong><small>Use any ordinary GSM phone to reach the BrainShare voice agent.</small></p></div>
+                <div><span>2</span><p><strong>Ask your question</strong><small>Speak naturally about a topic, lesson or homework problem.</small></p></div>
+                <div><span>3</span><p><strong>Learn by listening</strong><small>Receive clear guidance and keep learning wherever you live.</small></p></div>
+            </div>
+            <a class="btn btn-primary" href="tel:+256200911937">Call +256 200 911 937 <span aria-hidden="true">→</span></a>
+        </div>
+    </div>
+</section>
 
 <section class="section" id="how-it-works">
     <div class="container" id="for-everyone">

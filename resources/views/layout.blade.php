@@ -10,7 +10,7 @@
 </head>
 <body>
 <header class="site-header" data-site-header>
-    <a class="brand" href="{{ url('/') }}" aria-label="BrainShare home"><span class="brand-mark">B</span>BrainShare</a>
+    <a class="brand" href="{{ url('/') }}" aria-label="BrainShare home"><img class="brand-logo" src="{{ asset('images/brainshare_logo.png') }}" alt="">BrainShare</a>
     <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-nav-toggle>☰</button>
     <nav class="site-nav" aria-label="Main navigation">
         @auth
@@ -60,7 +60,7 @@
 
 <footer class="site-footer">
     <div class="container footer-row">
-        <a class="brand" href="{{ url('/') }}"><span class="brand-mark">B</span>BrainShare</a>
+        <a class="brand" href="{{ url('/') }}"><img class="brand-logo" src="{{ asset('images/brainshare_logo.png') }}" alt="">BrainShare</a>
         <div class="footer-links">
             <a href="https://wa.me/256200911937" target="_blank" rel="noopener">WhatsApp chatbot</a>
             <a href="tel:+256200911937">Voice agent: +256 200 911 937</a>

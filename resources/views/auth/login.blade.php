@@ -2,7 +2,7 @@
 @section('title', 'Sign in — BrainShare')
 @section('content')
 <div class="auth-shell"><section class="auth-card">
-    <a class="brand" href="{{ url('/') }}"><span class="brand-mark">B</span>BrainShare</a>
+    <a class="brand" href="{{ url('/') }}"><img class="brand-logo" src="{{ asset('images/brainshare_logo.png') }}" alt="">BrainShare</a>
     <div class="eyebrow">Welcome back</div><h1>Continue your learning journey.</h1>
     <p class="helper">Sign in to access your courses, library, exams and AI study companion.</p>
     <form method="post" action="/login" autocomplete="off">@csrf

@@ -2,7 +2,7 @@
 @section('title', 'Create your '.$role.' account — BrainShare')
 @section('content')
 <div class="auth-shell"><section class="auth-card">
-    <a class="brand" href="{{ url('/') }}"><span class="brand-mark">B</span>BrainShare</a>
+    <a class="brand" href="{{ url('/') }}"><img class="brand-logo" src="{{ asset('images/brainshare_logo.png') }}" alt="">BrainShare</a>
     <div class="eyebrow">Start learning</div><h1>Create your {{ $role }} account.</h1>
     <p class="helper">Set up your BrainShare profile and get closer to the learning resources you need.</p>
     <form method="post" action="/register/{{ $role }}" autocomplete="off">@csrf
