@@ -11,14 +11,18 @@ class AuthController extends Controller
 {
     public function home(Request $request)
     {
-        return redirect(match ($request->user()?->role) {
-            'student' => '/learn',
-            'parent', 'teacher' => '/students',
-            'author' => '/author/books',
-            'school_admin' => '/school',
-            'admin' => '/admin',
-            default => '/login',
-        });
+        if ($request->user()) {
+            return redirect(match ($request->user()->role) {
+                'student' => '/learn',
+                'parent', 'teacher' => '/students',
+                'author' => '/author/books',
+                'school_admin' => '/school',
+                'admin' => '/admin',
+                default => '/login',
+            });
+        }
+
+        return view('welcome');
     }
 
     public function login(Request $request)
