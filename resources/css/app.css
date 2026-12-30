@@ -337,3 +337,12 @@ EOF
         margin-left: 0;
     }
 }
+
+/* Slightly darker green launcher text */
+.chat-launcher .launcher-copy p {
+    color: #a8cdbb;
+}
+
+.chat-launcher .launcher-note {
+    color: #86ad9b;
+}
