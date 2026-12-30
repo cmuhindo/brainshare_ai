@@ -265,3 +265,39 @@ EOF
 .chat-composer-heading { align-items: center; }.chat-status { display: flex; align-items: center; gap: .45rem; color: var(--muted); font-size: .78rem; }.chat-status i { width: 8px; height: 8px; border-radius: 50%; background: #4dbb7c; box-shadow: 0 0 0 4px #e1f5e8; }
 .chat-composer form { display: grid; gap: .75rem; }.chat-composer textarea { max-width: none; min-height: 110px; resize: vertical; }.chat-composer-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }.chat-composer-footer small { color: var(--muted); font-size: .78rem; }
 @media (max-width: 580px) { .chat-history-heading, .chat-composer-heading, .chat-composer-footer { align-items: flex-start; flex-direction: column; }.chat-message { max-width: 100%; }.chat-composer-footer .btn { width: 100%; } }
+
+/* Improve contrast in the AI tutor launcher */
+.chat-launcher .learning-form input {
+    color: #10231e;
+    background: #f7fff9;
+    border-color: #8eb9a7;
+    caret-color: #0e6b54;
+}
+
+.chat-launcher .learning-form input::placeholder {
+    color: #547267;
+    opacity: 1;
+}
+
+.chat-launcher .learning-form input:focus {
+    color: #10231e;
+    background: #ffffff;
+    border-color: #0e6b54;
+    box-shadow: 0 0 0 3px rgba(14, 107, 84, .16);
+}
+
+.chat-launcher .btn-primary {
+    color: #ffffff;
+    background: #0e6b54;
+}
+
+.chat-launcher .btn-soft {
+    color: #083f32;
+    background: #d9f36a;
+    border-color: #d9f36a;
+}
+
+.chat-launcher .btn-soft:hover {
+    color: #083f32;
+    background: #cbe957;
+}
