@@ -67,7 +67,7 @@ h3 { font-size: 1.25rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: 2rem; }
 .trust-row { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; color: var(--muted); font-size: .88rem; }
 .trust-row span::before { content: '✓'; display: inline-grid; place-items: center; width: 19px; height: 19px; margin-right: .35rem; border-radius: 50%; color: var(--green-dark); background: var(--lime); font-weight: 700; }
-.hero-visual { position: relative; min-height: 500px; }
+.hero-visual { position: relative; min-height: 560px; }
 .visual-orbit { position: absolute; inset: 2% 3% 4% 6%; border: 1px dashed #b7d9c9; border-radius: 48% 52% 47% 53%; transform: rotate(-8deg); }
 .visual-panel { position: absolute; right: 0; top: 6%; width: min(395px, 92%); padding: 1.35rem; border: 1px solid rgba(255,255,255,.75); border-radius: 24px; background: rgba(255,255,255,.84); box-shadow: var(--shadow); backdrop-filter: blur(8px); }
 .panel-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.2rem; color: var(--muted); font-size: .8rem; }
@@ -81,9 +81,9 @@ h3 { font-size: 1.25rem; }
 .lesson { display: flex; gap: .75rem; align-items: center; padding: .8rem; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
 .lesson-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; color: var(--green); background: var(--mint); font-weight: 700; }
 .lesson small { display: block; color: var(--muted); }
-.hero-learner-card { position: absolute; left: -3%; bottom: 7%; z-index: 2; width: 184px; padding: .45rem; border: 1px solid rgba(255,255,255,.8); border-radius: 22px; background: #fff; box-shadow: var(--shadow); transform: rotate(-5deg); }
-.hero-learner-card img { display: block; width: 100%; height: 168px; border-radius: 17px; object-fit: cover; object-position: center; }
-.hero-learner-card span { display: block; padding: .6rem .45rem .35rem; color: var(--green-dark); }
+.hero-learner-card { position: absolute; left: -7%; bottom: 2%; z-index: 2; width: min(360px, 88%); padding: .6rem; border: 1px solid rgba(255,255,255,.8); border-radius: 22px; background: #fff; box-shadow: var(--shadow); transform: rotate(-5deg); }
+.hero-learner-card img { display: block; width: 100%; height: 350px; border-radius: 17px; object-fit: cover; object-position: center; }
+.hero-learner-card span { display: block; padding: .75rem .55rem .4rem; color: var(--green-dark); }
 .hero-learner-card strong, .hero-learner-card small { display: block; }
 .hero-learner-card small { margin-top: .1rem; color: var(--muted); font-size: .76rem; }
 .float-chip { position: absolute; left: 0; bottom: 8%; display: flex; align-items: center; gap: .7rem; padding: .75rem 1rem; border: 1px solid #e2ebc5; border-radius: 16px; background: #fff; box-shadow: var(--shadow); font-size: .84rem; font-weight: 700; transform: rotate(-5deg); }
@@ -161,7 +161,7 @@ h3 { font-size: 1.25rem; }
     .site-header.open .site-nav { order: 3; flex-direction: column; align-items: flex-start; gap: .85rem; margin-left: 0; }
     .site-header.open .header-actions { order: 4; }
     .hero-grid, .split { grid-template-columns: 1fr; }
-    .hero-visual { min-height: 440px; }
+    .hero-visual { min-height: 500px; }
     .feature-grid { grid-template-columns: 1fr; }
     .video-grid, .learner-story { grid-template-columns: 1fr; }
     .learner-copy { padding: 1rem .5rem .5rem; }
@@ -170,9 +170,9 @@ h3 { font-size: 1.25rem; }
 @media (max-width: 480px) {
     h1 { font-size: 2.8rem; }
     .hero { padding-top: 3.5rem; }
-    .hero-visual { min-height: 390px; transform: scale(.92); transform-origin: top center; margin-bottom: -2rem; }
-    .hero-learner-card { left: 1%; width: 160px; }
-    .hero-learner-card img { height: 145px; }
+    .hero-visual { min-height: 470px; transform: scale(.92); transform-origin: top center; margin-bottom: -2rem; }
+    .hero-learner-card { left: 1%; bottom: 1%; width: 210px; }
+    .hero-learner-card img { height: 235px; }
     .float-chip { left: 2%; }
 }
 EOF
