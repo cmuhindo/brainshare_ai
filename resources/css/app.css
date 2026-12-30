@@ -81,6 +81,11 @@ h3 { font-size: 1.25rem; }
 .lesson { display: flex; gap: .75rem; align-items: center; padding: .8rem; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
 .lesson-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; color: var(--green); background: var(--mint); font-weight: 700; }
 .lesson small { display: block; color: var(--muted); }
+.hero-learner-card { position: absolute; left: -3%; bottom: 7%; z-index: 2; width: 184px; padding: .45rem; border: 1px solid rgba(255,255,255,.8); border-radius: 22px; background: #fff; box-shadow: var(--shadow); transform: rotate(-5deg); }
+.hero-learner-card img { display: block; width: 100%; height: 168px; border-radius: 17px; object-fit: cover; object-position: center; }
+.hero-learner-card span { display: block; padding: .6rem .45rem .35rem; color: var(--green-dark); }
+.hero-learner-card strong, .hero-learner-card small { display: block; }
+.hero-learner-card small { margin-top: .1rem; color: var(--muted); font-size: .76rem; }
 .float-chip { position: absolute; left: 0; bottom: 8%; display: flex; align-items: center; gap: .7rem; padding: .75rem 1rem; border: 1px solid #e2ebc5; border-radius: 16px; background: #fff; box-shadow: var(--shadow); font-size: .84rem; font-weight: 700; transform: rotate(-5deg); }
 .float-chip b { display: grid; place-items: center; width: 33px; height: 33px; border-radius: 50%; color: var(--green-dark); background: var(--lime); }
 
@@ -166,6 +171,8 @@ h3 { font-size: 1.25rem; }
     h1 { font-size: 2.8rem; }
     .hero { padding-top: 3.5rem; }
     .hero-visual { min-height: 390px; transform: scale(.92); transform-origin: top center; margin-bottom: -2rem; }
+    .hero-learner-card { left: 1%; width: 160px; }
+    .hero-learner-card img { height: 145px; }
     .float-chip { left: 2%; }
 }
 EOF

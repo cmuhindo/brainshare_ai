@@ -26,10 +26,26 @@
                     <div class="lesson"><span class="lesson-icon">↗</span><div><strong>Past paper practice</strong><small>Build exam confidence</small></div></div>
                 </div>
             </div>
+            <div class="hero-learner-card"><img src="{{ asset('images/brainshare-hero-learner.jpg') }}" alt="African student studying with a smartphone" loading="eager"><span><strong>Learn anywhere</strong><small>with BrainShare</small></span></div>
             <div class="float-chip"><b>✦</b><span>Personalised support<br><small>whenever you need it</small></span></div>
         </div>
     </div>
 </section>
+
+<section class="section media-section" id="stories">
+    <div class="container">
+        <div class="section-heading"><div class="eyebrow">See BrainShare in action</div><h2>Learning support that travels with you.</h2><p>Explore how BrainShare helps students discover resources, ask better questions and keep learning beyond the classroom.</p></div>
+        <div class="video-grid">
+            <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/KLpU79gmYjE" title="BrainShare learning video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-copy"><span class="video-label">Watch · 01</span><h3>Discover a smarter way to learn</h3><p>See how an AI-powered learning companion can make study time more focused and useful.</p></div></article>
+            <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/2_KBE0MAlgY" title="BrainShare remote learning video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-copy"><span class="video-label">Watch · 02</span><h3>Keep learning beyond the classroom</h3><p>Learn more about flexible, accessible support for students, families and schools.</p></div></article>
+        </div>
+        <div class="learner-story">
+            <div class="learner-photo"><img src="{{ asset('images/brainshare-learner.jpg') }}" alt="Young African learner studying with a smartphone" loading="lazy"><span class="photo-badge">Learning anywhere</span></div>
+            <div class="learner-copy"><div class="eyebrow">Made for real student life</div><h3>Every learner deserves a helpful next step.</h3><p>Whether a student is revising at home, travelling to school or asking a question over WhatsApp, BrainShare keeps useful learning support within reach.</p><a class="btn btn-soft" href="https://wa.me/256200911937" target="_blank" rel="noopener">Talk to the learning team →</a></div>
+        </div>
+    </div>
+</section>
+
 
 <section class="section" id="how-it-works">
     <div class="container" id="for-everyone">
@@ -49,20 +65,6 @@
             <div class="channel"><span class="channel-badge">WA</span><div><strong>WhatsApp chatbot</strong><p>Ask questions and get learning support from wherever you are.</p><a class="phone" href="https://wa.me/256200911937" target="_blank" rel="noopener">+256 200 911 937</a></div></div>
             <div class="channel"><span class="channel-badge">☎</span><div><strong>Voice learning agent</strong><p>Prefer to speak? Call the same number for remote learning support.</p><a class="phone" href="tel:+256200911937">+256 200 911 937</a></div></div>
             <div class="channel"><span class="channel-badge">◎</span><div><strong>Designed for real learning</strong><p>Students, parents, teachers and schools can each play their part in progress.</p></div></div>
-        </div>
-    </div>
-</section>
-
-<section class="section media-section" id="stories">
-    <div class="container">
-        <div class="section-heading"><div class="eyebrow">See BrainShare in action</div><h2>Learning support that travels with you.</h2><p>Explore how BrainShare helps students discover resources, ask better questions and keep learning beyond the classroom.</p></div>
-        <div class="video-grid">
-            <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/KLpU79gmYjE" title="BrainShare learning video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-copy"><span class="video-label">Watch · 01</span><h3>Discover a smarter way to learn</h3><p>See how an AI-powered learning companion can make study time more focused and useful.</p></div></article>
-            <article class="video-card"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/2_KBE0MAlgY" title="BrainShare remote learning video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="video-copy"><span class="video-label">Watch · 02</span><h3>Keep learning beyond the classroom</h3><p>Learn more about flexible, accessible support for students, families and schools.</p></div></article>
-        </div>
-        <div class="learner-story">
-            <div class="learner-photo"><img src="{{ asset('images/brainshare-learner.jpg') }}" alt="Young African learner studying with a smartphone" loading="lazy"><span class="photo-badge">Learning anywhere</span></div>
-            <div class="learner-copy"><div class="eyebrow">Made for real student life</div><h3>Every learner deserves a helpful next step.</h3><p>Whether a student is revising at home, travelling to school or asking a question over WhatsApp, BrainShare keeps useful learning support within reach.</p><a class="btn btn-soft" href="https://wa.me/256200911937" target="_blank" rel="noopener">Talk to the learning team →</a></div>
         </div>
     </div>
 </section>
